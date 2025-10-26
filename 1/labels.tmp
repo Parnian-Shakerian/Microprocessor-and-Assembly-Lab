@@ -1,0 +1,31 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.1.42</VERSION>
+ <DEVICE>ATmega32</DEVICE>
+ <WORKING_DIR>D:\AVR Projects\First_Exercise</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes</DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\Appnotes\m32def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>D:\AVR Projects\First_Exercise\First_Exercise.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>D:\AVR Projects\First_Exercise\First_Exercise.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>D:\AVR Projects\First_Exercise\First_Exercise.map</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <L4><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>12</LINE></L4>
+  <START><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>14</LINE></START>
+  <DELAY><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>31</LINE></DELAY>
+  <L5><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>21</LINE></L5>
+  <REVERSE><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>23</LINE></REVERSE>
+  <L1><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>33</LINE></L1>
+  <L2><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>34</LINE></L2>
+  <L3><FILE>D:\AVR Projects\First_Exercise\First_Exercise.asm</FILE><LINE>35</LINE></L3>
+ </LABELS>
+</ASSEMBLER_INFO>

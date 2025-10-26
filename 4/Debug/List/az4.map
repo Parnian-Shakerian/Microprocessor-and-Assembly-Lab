@@ -1,0 +1,27 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+minute2                                                                           0x0260       2
+hour1                                                                             0x0262       2
+hour2                                                                             0x0264       2
+number                                                                            0x0266      10
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+dot                                                                               R5           1
+counter                                                                           R6,R7        2
+second1                                                                           R8,R9        2
+second2                                                                           R10,R11      2
+minute1                                                                           R12,R13      2
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+timer0_comp_isr                                                                   0x00074     19
+timer1_compa_isr                                                                  0x00087    123
+main                                                                              0x00102    130

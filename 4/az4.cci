@@ -1,0 +1,13 @@
+VERSION:3 SOURCE_TIMESTAMP:555EBED5
+NODE:I LEVEL:0 LINE:24 "C:\cvavr\inc\mega32.h"
+NODE:I LEVEL:0 LINE:25 "C:\cvavr\inc\delay.h"
+NODE:V LEVEL:0 LINE:27 "dot -> R5"
+NODE:V LEVEL:0 LINE:28 "counter -> R6,R7"
+NODE:V LEVEL:0 LINE:30 "second1 -> R8,R9"
+NODE:V LEVEL:0 LINE:31 "second2 -> R10,R11"
+NODE:V LEVEL:0 LINE:32 "minute1 -> R12,R13"
+NODE:V LEVEL:0 LINE:33 "minute2 -> RAM:????"
+NODE:V LEVEL:0 LINE:34 "hour1 -> RAM:????"
+NODE:V LEVEL:0 LINE:35 "hour2 -> RAM:????"
+NODE:V LEVEL:0 LINE:37 "number -> RAM:????"
+NODE:F LEVEL:0 LINE:40 "main(void)"

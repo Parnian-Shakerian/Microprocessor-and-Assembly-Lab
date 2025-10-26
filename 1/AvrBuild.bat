@@ -1,0 +1,2 @@
+@ECHO OFF
+"C:\Program Files (x86)\Atmel\AVR Tools\AvrAssembler2\avrasm2.exe" -S "D:\AVR Projects\First_Exercise\labels.tmp" -fI -W+ie -C V2E -o "D:\AVR Projects\First_Exercise\First_Exercise.hex" -d "D:\AVR Projects\First_Exercise\First_Exercise.obj" -e "D:\AVR Projects\First_Exercise\First_Exercise.eep" -m "D:\AVR Projects\First_Exercise\First_Exercise.map" "D:\AVR Projects\First_Exercise\First_Exercise.asm"
