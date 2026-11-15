@@ -4,22 +4,20 @@ A collection of laboratory assignments and practical experiments in **Microcontr
 
 ## Overview
 
-This repository contains a series of laboratory exercises focused on AVR microcontroller architecture, low-level programming, and embedded systems development.
-
-The experiments cover fundamental assembly programming concepts and progressively explore hardware interfacing, peripheral configuration, and real-time embedded applications using AVR microcontrollers.
+This repository contains a series of laboratory exercises focused on AVR microcontroller architecture, low-level programming, and embedded systems development. The experiments cover fundamental assembly programming concepts and progressively explore hardware interfacing, peripheral configuration, and real-time embedded applications using AVR microcontrollers.
 
 ## Laboratory Assignments
 
 | Directory | Description |
 |:--|:--|
 | `1` – `3` | Fundamental AVR assembly programming and introductory seven-segment display applications |
-| `4 (7 Segment and timer, clock)/` | Timer configuration and implementation of a digital clock using seven-segment displays |
-| `5 (LED Matrix, display A to F)/` | LED matrix interfacing, scanning techniques, and character pattern generation |
-| `6 (LCD, clock)/` | LCD interfacing and digital clock implementation |
-| `7 (ADC, Temp sensor and lcd)/` | Analog-to-Digital Conversion (ADC), LM35 temperature sensing, and LCD interfacing |
-| `8 (key pad, calculator)/` | Matrix keypad interfacing and calculator implementation |
-| `9 (serial port, USART, Terminal)/` | Serial communication using USART and terminal interfacing |
-| `10 (external interrupts)/` | External interrupt configuration and interrupt-driven programming |
+| `4 (7 Segment and timer, clock)` | Timer configuration and implementation of a digital clock using seven-segment displays |
+| `5 (LED Matrix, display A to F)` | LED matrix interfacing, scanning techniques, and character pattern generation |
+| `6 (LCD, clock)` | LCD interfacing and digital clock implementation |
+| `7 (ADC, Temp sensor and lcd)` | Analog-to-Digital Conversion (ADC), LM35 temperature sensing, and LCD interfacing |
+| `8 (key pad, calculator)` | Matrix keypad interfacing and calculator implementation |
+| `9 (serial port, USART, Terminal)` | Serial communication using USART and terminal interfacing |
+| `10 (external interrupts)` | External interrupt configuration and interrupt-driven programming |
 
 ## Technical Topics
 
