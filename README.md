@@ -12,17 +12,14 @@ The experiments cover fundamental assembly programming concepts and progressivel
 
 | Directory | Description |
 |:--|:--|
-| `HW1/` – `HW3/` | Fundamental AVR assembly programming and introductory seven-segment display applications |
-| `HW4 (7 Segment and timer, clock)/` | Timer configuration and implementation of a digital clock using seven-segment displays |
-| `HW5 (LED Matrix, display A to F)/` | LED matrix interfacing, scanning techniques, and character pattern generation |
-| `HW6 (LCD, clock)/` | LCD interfacing and digital clock implementation |
-| `HW7 (ADC, Temp sensor and lcd)/` | Analog-to-Digital Conversion (ADC), LM35 temperature sensing, and LCD interfacing |
-| `HW8 (key pad, calculator)/` | Matrix keypad interfacing and calculator implementation |
-| `HW9 (serial port, USART, Terminal)/` | Serial communication using USART and terminal interfacing |
-| `HW10 (external interrupts)/` | External interrupt configuration and interrupt-driven programming |
-| `exam_19/` | Examination exercises and implementations |
-| `sample_exams.zip` | Supplementary examination materials |
-| `test/` | Introductory programming tests and experiments |
+| `1/` – `3/` | Fundamental AVR assembly programming and introductory seven-segment display applications |
+| `4 (7 Segment and timer, clock)/` | Timer configuration and implementation of a digital clock using seven-segment displays |
+| `5 (LED Matrix, display A to F)/` | LED matrix interfacing, scanning techniques, and character pattern generation |
+| `6 (LCD, clock)/` | LCD interfacing and digital clock implementation |
+| `7 (ADC, Temp sensor and lcd)/` | Analog-to-Digital Conversion (ADC), LM35 temperature sensing, and LCD interfacing |
+| `8 (key pad, calculator)/` | Matrix keypad interfacing and calculator implementation |
+| `9 (serial port, USART, Terminal)/` | Serial communication using USART and terminal interfacing |
+| `10 (external interrupts)/` | External interrupt configuration and interrupt-driven programming |
 
 ## Technical Topics
 
@@ -45,7 +42,7 @@ The embedded C projects primarily follow **CodeVisionAVR** conventions and use d
 - `delay.h`
 - `alcd.h`
 
-Some projects target the **ATmega32** microcontroller. For example, `HW7.c` specifies an operating clock frequency of **8 MHz**.
+Some projects target the **ATmega32** microcontroller.
 
 **Note:** These projects are designed for AVR microcontroller development environments and are not standard desktop C applications. Their source code may require CodeVisionAVR-specific libraries and compiler configurations. They should not be assumed to be directly compatible with `avr-gcc`.
 
