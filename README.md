@@ -12,7 +12,7 @@ The experiments cover fundamental assembly programming concepts and progressivel
 
 | Directory | Description |
 |:--|:--|
-| `1/` – `3/` | Fundamental AVR assembly programming and introductory seven-segment display applications |
+| `1` – `3` | Fundamental AVR assembly programming and introductory seven-segment display applications |
 | `4 (7 Segment and timer, clock)/` | Timer configuration and implementation of a digital clock using seven-segment displays |
 | `5 (LED Matrix, display A to F)/` | LED matrix interfacing, scanning techniques, and character pattern generation |
 | `6 (LCD, clock)/` | LCD interfacing and digital clock implementation |
@@ -42,11 +42,7 @@ The embedded C projects primarily follow **CodeVisionAVR** conventions and use d
 - `delay.h`
 - `alcd.h`
 
-Some projects target the **ATmega32** microcontroller.
-
-**Note:** These projects are designed for AVR microcontroller development environments and are not standard desktop C applications. Their source code may require CodeVisionAVR-specific libraries and compiler configurations. They should not be assumed to be directly compatible with `avr-gcc`.
-
-**Important:** Hardware configurations, pin assignments, and compiler settings may differ between experiments. Always refer to the documentation and configuration of the individual laboratory before building or running a project.
+**Note:** These projects are designed for AVR microcontroller development environments and are not standard desktop C applications. Their source code may require CodeVisionAVR-specific libraries and compiler configurations. They should not be assumed to be directly compatible with `avr-gcc`. Hardware configurations, pin assignments, and compiler settings may differ between experiments.
 
 ## Repository Structure
 
@@ -59,4 +55,4 @@ Each laboratory directory may contain:
 
 ## Instructor
 
-Instructor مهندس هاشم مشحون (Engineer Hashem Mashhoun)
+Instructor Hashem Mashhoun
